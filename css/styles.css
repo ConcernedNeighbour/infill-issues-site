@@ -1,0 +1,7 @@
+body { font-family: sans-serif; background: #fff; color: #111; padding: 1rem; }
+header { text-align: center; margin-bottom: 2rem; }
+.tagline { font-style: italic; color: #e6007e; }
+.cta-button { display: inline-block; padding: 10px 20px; background: #e6007e; color: #fff; text-decoration: none; margin: 1rem 0; }
+.report-grid { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+.card { border: 1px solid #ccc; padding: 1rem; width: 200px; text-align: center; }
+footer { margin-top: 3rem; text-align: center; font-size: 0.9rem; }
